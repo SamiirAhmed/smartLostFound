@@ -1,0 +1,26 @@
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Env
+frontend/.env
+frontend/.env.local
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local temp
+cookie.txt
+
+# Uploads runtime files
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/

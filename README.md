@@ -22,10 +22,10 @@ A full-stack lost and found system built with:
 
 ## 2. Backend Setup (XAMPP)
 
-1. Place project in `htdocs` (already done in your case).
+1. Place project in `htdocs`.
 2. Update DB credentials if needed in `backend/config/database.php`.
 3. Start Apache and MySQL.
-4. API base URL will be:
+4. API base URL:
    - `http://localhost/Smart%20Lost/backend`
 
 ## 3. Frontend Setup
@@ -34,7 +34,7 @@ A full-stack lost and found system built with:
 2. Install dependencies:
    - `npm install`
 3. Start app:
-   - `npm start`
+   - `npm run dev`
 4. Optional env file (`frontend/.env`):
    - `REACT_APP_API_ROOT=http://localhost/Smart%20Lost/backend`
    - `REACT_APP_API_BASE=http://localhost/Smart%20Lost/backend/index.php`
@@ -51,7 +51,7 @@ A full-stack lost and found system built with:
 - `POST /api/messages`
 - `GET /api/notifications`
 
-## Default Seed Accounts (from SQL)
+## Default Seed Accounts
 
 - Admin: `admin@lostfound.com` / `admin123`
 - User: `ahmed@email.com` / `user123`
